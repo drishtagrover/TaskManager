@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Delicious+Handrawn&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+}
+.page{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 60px;
+    background: linear-gradient(
+    135deg,
+    #FFCA99,
+    #D69456
+    );
+
+
+}
+.todo-text {
+  font-family: "Urbanist", sans-serif;
+  font-size: 18px;
+}
+
+.todo-container{
+    width: 100%;
+    max-width: 480px;
+    background: #fffdd0;
+    padding: 24px;
+    border: 3px solid var(--dark-brown);
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+.input-row{
+    display: flex;
+    gap: 12px;
+}
+.app {
+  max-width: 450px;
+  margin: 80px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid var(--dark-brown);
+}
+
+button {
+  background: var(--caramel);
+  color: var(--dark-brown);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--caramel);
+  color: var(--dark-brown);
+}
+
+
+.error {
+  color: red;
+  margin-top: 8px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+li span {
+  flex: 1;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.remove-btn {
+  background: var(--caramel);
+  color: var(--dark-brown);
+}
+
+.remove-btn:hover {
+  background: var(--caramel);
+  color: var(--dark-brown);
+}
+h1 {
+  font-family: "Delicious Handrawn", cursive;
+  color: var(--dark-brown);
+}
